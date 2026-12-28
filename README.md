@@ -22,22 +22,32 @@
 
 ## 官方信息源（优先）
 
+**校对原则（2026-12-28 Jack 定）**：所有法律法规内容校对，优先以国家级网站为准；搜索不到，则依次以国家职能部门、省级、市级文件为准。
+
 收录与核对优先使用以下官方途径：
+
+**国家级**
 
 - 国家法律法规数据库 https://flk.npc.gov.cn/index — 法律、行政法规、司法解释、地方性法规
 - 国家规章库 https://www.gov.cn/zhengce/xxgk/gjgzk/ — 部门规章、地方政府规章
+- 最高人民法院 https://www.court.gov.cn/ — 司法解释
+
+**国家职能部门**
+
 - 人力资源和社会保障部 https://www.mohrss.gov.cn/ — 规章库 https://www.mohrss.gov.cn/xxgk2020/gzk/ 、政策文件库 https://www.mohrss.gov.cn/xxgk2020/zcwjk/
+- 工业和信息化部 https://www.miit.gov.cn/
+
+**省级**
+
+- 江苏省人民政府 https://www.jiangsu.gov.cn/ — 省政府规章
 - 江苏省人大法规库 https://wjk.jsrd.gov.cn:8004/ — 江苏省地方性法规
 - 江苏省人力资源和社会保障厅 https://jshrss.jiangsu.gov.cn/
-- 盐城市人力资源和社会保障局 https://jsychrss.yancheng.gov.cn/
-- 工业和信息化部 https://www.miit.gov.cn/
 - 江苏省工业和信息化厅 https://gxt.jiangsu.gov.cn/
 
-补充来源：
+**市级**
 
-- 最高人民法院 https://www.court.gov.cn/ — 司法解释
-- 江苏省人民政府 https://www.jiangsu.gov.cn/ — 省政府规章
 - 盐城市人民政府 https://www.yancheng.gov.cn/ — 盐城地方文件、最低工资通知
+- 盐城市人力资源和社会保障局 https://jsychrss.yancheng.gov.cn/
 
 ## 收录与命名约定
 
